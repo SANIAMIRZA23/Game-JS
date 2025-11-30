@@ -1,0 +1,69 @@
+.heading {
+    color: crimson;
+    font-weight: bold;
+    transition: color 0.3s ease, transform 0.3s ease;
+    cursor: pointer;
+}
+
+.heading:hover {
+    color: darkred;
+    transform: scale(1.05);
+}
+
+#scoreDisplay,
+#levelDisplay {
+    color: crimson;
+    font-weight: bold;
+}
+
+#scoreDisplay,
+#timerDisplay,
+#levelDisplay:hover {
+    color: darkred;
+    transform: scale(1.05);
+}
+
+#gameArea {
+    width: 500px;
+    height: 350px;
+    background: #fce4ec;
+    margin-top: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+#box {
+    width: 60px;
+    height: 60px;
+    background: #6a1b9a;
+    position: absolute;
+    top: 150px;
+    left: 220px;
+    border-radius: 10px;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+#target {
+    width: 40px;
+    height: 40px;
+    background: #f44336;
+    position: absolute;
+    border-radius: 5px;
+}
+
+#restartBtn {
+    background-color: darkred;
+    color: #fff;
+    padding: 8px 20px;
+    border-radius: 6px;
+    border: none;
+}
+
+
+#restartBtn:hover {
+    background-color: crimson;
+    color: #fff;
+    padding: 8px 20px;
+    border-radius: 6px;
+    border: none;
+}
